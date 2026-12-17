@@ -33,5 +33,4 @@ function nexoraFramesPlugin(): Plugin {
 }
 export default defineConfig({
   plugins: [react(), tailwindcss(), nexoraFramesPlugin()],
-  base: '/Nexora-headphones/',
 })
